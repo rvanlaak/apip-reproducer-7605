@@ -9,28 +9,28 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@api-platform/admin": "^4.0.7",
-    "@fontsource/poppins": "^5.2.6",
-    "@tailwindcss/forms": "^0.5.10",
-    "@tailwindcss/postcss": "^4.1.7",
-    "@tanstack/react-query": "^5.76.1",
-    "formik": "^2.4.6",
+    "@api-platform/admin": "^4.0.8",
+    "@fontsource/poppins": "^5.2.7",
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/postcss": "^4.1.18",
+    "@tanstack/react-query": "^5.90.20",
+    "formik": "^2.4.9",
     "isomorphic-unfetch": "^4.0.2",
-    "next": "^15.3.2",
-    "postcss": "^8.5.3",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "tailwindcss": "^4.1.7"
+    "next": "^15.5.9",
+    "postcss": "^8.5.6",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "tailwindcss": "^4.1.18"
   },
   "devDependencies": {
-    "@babel/core": "^7.27.1",
+    "@babel/core": "^7.28.6",
     "@popperjs/core": "^2.11.8",
-    "@types/node": "^22.15.18",
-    "@types/react": "^19.1.4",
-    "@types/react-dom": "^19.1.5",
-    "eslint": "^9.26.0",
-    "eslint-config-next": "^15.3.2",
-    "typescript": "^5.8.3"
+    "@types/node": "^22.19.7",
+    "@types/react": "^19.2.9",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^15.5.9",
+    "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "@babel/core": "^7.19.0",
